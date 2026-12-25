@@ -2,7 +2,7 @@
 
 A small installable web app (PWA) that lists upcoming SpaceX launches: the mission, the vehicle (Falcon 9, Falcon Heavy or Starship), the launch site and pad, and the time in your own time zone. It has a live countdown to the next launch and keeps itself up to date.
 
-**Live:** https://notmattgraham.github.io/launch-manifest/
+**Live:** https://notmattgraham.com/launch-manifest/
 
 Unofficial fan project. Not affiliated with or endorsed by SpaceX.
 
